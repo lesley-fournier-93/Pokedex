@@ -1,0 +1,290 @@
+.card-small {
+  width: 250px;
+  height: 350px;
+  background-color: white;
+}
+
+.card-small:hover {
+  cursor: pointer;
+}
+
+
+.card-small:hover .card-small-img {
+  transform: scale(1.05);
+  filter: drop-shadow(5px 5px 8px#FFCB05);
+}
+
+.card-small-top {
+  display: flex;
+  justify-content: space-between;
+  height: 46px;
+  padding: 8px;
+  font-size: 20px;
+}
+
+.card-id {
+  font-weight: 800;
+  color: #15343f;
+  margin-left: 10px;
+}
+
+
+.card-name {
+  color: #15343f;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+.card-name::first-letter {
+  text-transform: capitalize;
+}
+
+.card-small-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 240px;
+}
+
+.card-small-img {
+  margin-top: 50px;
+  height: 100%;
+  transition: transform 200ms ease-in-out, filter 50ms ease-in-out;
+}
+
+.card-big {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 740px;
+  background-color: white;
+  font-size: 24px;
+}
+
+.card-big-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  font-size: 32px;
+}
+
+.card-big-type-area {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 6px;
+}
+
+.type {
+  padding: 0 12px;
+}
+
+.card-big-img-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+
+.card-big-img {
+  width: 78%;
+  filter: drop-shadow(5px 5px 8px #2222227e);
+}
+
+.card-big-info-section {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-big-info-tabs {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-big-tab {
+  width: 33%;
+  text-align: center;
+  background-color: white;
+  transition: background-color 150ms ease-in-out;
+}
+
+.card-big-tab:hover {
+  cursor: pointer;
+  background-color: #e7e7e7;
+}
+
+.card-big-info {
+  display: flex;
+  justify-content: center;
+}
+
+#tableInfo > tbody > tr > td:nth-child(1) {
+  width: 176px;
+  font-weight: 600;
+}
+
+#tableInfo > tbody > tr > td:nth-child(2) {
+  width: 260px;
+  padding-left: 40px;
+}
+
+#evoChain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 240px;
+}
+
+#evoChain > img {
+  width: 132px;
+}
+
+.arrow {
+  width: 30px !important;
+  color: black;
+}
+
+@media (max-width: 720px) {
+  .card-small {
+    width: 212px;
+    height: 270px;
+  }
+
+  .card-small-top {
+    height: 40px;
+    padding: 6px;
+    font-size: 18px;
+  }
+
+  .card-small-body {
+    height: 146px;
+  }
+
+  .card-big {
+    width: 370px;
+    height: 556px;
+    font-size: 18px;
+  }
+
+  .card-big-top {
+    padding: 4px 12px;
+    font-size: 30px;
+  }
+
+  #tableInfo > tbody > tr > td:nth-child(1) {
+    width: 150px;
+  }
+
+  #tableInfo > tbody > tr > td:nth-child(2) {
+    padding-left: 20px;
+  }
+
+  #evoChain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    height: 174px;
+  }
+
+  #evoChain > img {
+    width: 108px;
+  }
+
+  .arrow {
+    width: 15px !important;
+  }
+}
+
+@media (max-width: 500px) {
+  .card-small {
+    width: 152px;
+    height: 203px;
+  }
+
+  .card-small-top {
+    height: 28px;
+    padding: 4px;
+    font-size: 14px;
+  }
+
+  .card-id {
+    font-weight: 400;
+  }
+
+  .card-small-body {
+    height: 110px;
+  }
+
+  .card-small-img {
+    height: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .card-small {
+    width: 138px;
+    height: 180px;
+  }
+
+  .card-small-top {
+    height: 26px;
+    padding: 4px;
+    font-size: 13px;
+  }
+
+  .card-id {
+    font-weight: 400;
+    margin-left: 0 !important;
+  }
+  .card-name {
+    margin-right: 0;
+  }
+
+  .card-small-body {
+    height: 96px;
+  }
+
+  .card-small-img {
+    height: 100%;
+  }
+
+  .card-big {
+    width: 260px;
+    height: 470px;
+  }
+
+  #tableInfo {
+    height: 60px;
+    font-size: 16px;
+  }
+
+  .card-big-img {
+    width: 65%;
+  }
+
+  #tableInfo > tbody > tr > td:nth-child(1) {
+    width: 190px;
+  }
+
+  #tableInfo > tbody > tr > td:nth-child(2) {
+    padding-left: 10px;
+  }
+
+  #evoChain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    height: 174px;
+  }
+
+  #evoChain > img {
+    width: 75px;
+  }
+
+  .arrow {
+    width: 10px !important;
+  }
+}

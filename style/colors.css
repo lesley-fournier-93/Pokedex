@@ -1,0 +1,145 @@
+/* colors picked from https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-viii/legends-arceus/xx.png, where xx is the type number */
+
+.border-bug {
+    border: 7px solid #a0a028;
+}
+
+.bg-bug {
+    background-color: #a0a028c9 !important;
+}
+
+.border-dark {
+    border: 7px solid #4f4747;
+}
+
+.bg-dark {
+    background-color: #4f4747c9 !important;
+}
+
+.border-dragon {
+    border: 7px solid #576fbd;
+}
+
+.bg-dragon {
+    background-color: #576fbdc9 !important;
+}
+
+.border-electric {
+    border: 7px solid #e0bd28;
+}
+
+.bg-electric {
+    background-color: #e0bd28c9;
+}
+
+.border-fairy {
+    border: 7px solid #e28de2;
+}
+
+.bg-fairy {
+    background-color: #e28de2c9 !important;
+}
+
+.border-fighting {
+    border: 7px solid #e59121;
+}
+
+.bg-fighting {
+    background-color: #e59121c9 !important;
+}
+
+.border-fire {
+    border: 7px solid #e5613e;
+}
+
+.bg-fire {
+    background-color: #e5613ec9 !important;
+}
+
+.border-flying {
+    border: 7px solid #74abd1;
+}
+
+.bg-flying {
+    background-color: #74abd1c9 !important;
+}
+
+.border-ghost {
+    border: 7px solid #6f4570;
+}
+
+.bg-ghost {
+    background-color: #6f4570c9;
+}
+
+.border-grass {
+    border: 7px solid #429937;
+}
+
+.bg-grass {
+    background-color: #429937c9 !important;
+}
+
+.border-ground {
+    border: 7px solid #a5733c;
+}
+
+.bg-ground {
+    background-color: #a5733cc9 !important;
+}
+
+.border-ice {
+    border: 7px solid #47c9c9;
+}
+
+.bg-ice {
+    background-color: #47c9c9c9 !important;
+}
+
+.border-normal {
+    border: 7px solid #828282;
+}
+
+.bg-normal {
+    background-color: #828282c9 !important;
+}
+
+.border-poison {
+    border: 7px solid #9454cc;
+}
+
+.bg-poison {
+    background-color: #9454ccc9;
+}
+
+.border-psychic {
+    border: 7px solid #ea6c8d;
+}
+
+.bg-psychic {
+    background-color: #ea6c8dc9;
+}
+
+.border-rock {
+    border: 7px solid #aaa581;
+}
+
+.bg-rock {
+    background-color: #aaa581c9;
+}
+
+.border-steel {
+    border: 7px solid #6badc9;
+}
+
+.bg-steel {
+    background-color: #6badc9c9;
+}
+
+.border-water {
+    border: 7px solid #309ae2;
+}
+
+.bg-water {
+    background-color: #309ae2c9;
+}

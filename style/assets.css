@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif !important;
+    color: #313131;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+.progress {
+    background-color: #e7e7e7;
+}
+
+button {
+    margin-top: 32px;
+    padding: 6px 12px;
+    background-color:#FDCA05;
+    border: 5px solid #20547D;
+    border-radius: 10px;
+    color: #20547D;
+   font-weight: bolder;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(5px 5px 5px yellow);
+    transition: transform 100ms ease-in-out, filter 50ms ease-in-out;
+}
+
+@media (max-width: 720px) {
+    button {
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 720px) {
+    button {
+        margin-top: 8px;
+    }
+}
